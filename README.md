@@ -30,25 +30,23 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Software Engineer with 5+ years of professional experience** building scalable, responsive, and performance-focused web and mobile applications.
+I'm a **Software Engineer with less than 1 years of professional experience** building scalable, responsive, and performance-focused web and mobile applications.
 
-My primary expertise is in **React.js, Next.js, React Native, JavaScript, Angular and TypeScript**, with hands-on experience in backend development using **Node.js, Express.js, Java, and Spring Boot**.
+My primary expertise is in **React.js, JavaScript, Angular and TypeScript**, with hands-on experience in backend development using **Node.js, Express.js, Java, and Spring Boot**.
 
 ```javascript
-const sanjay = {
-  name: "Sanjay Yadav",
+const vikas = {
+  name: "Vikas Pal",
   role: "Software Engineer / Full Stack Engineer",
-  experience: "5 Years",
+  experience: "less than 1 Years",
 
   primarySkills: [
     "React.js",
-    "Next.js",
     "Angular",
-    "React Native",
     "JavaScript",
     "TypeScript",
     "Redux",
-    "Angular"
+    
   ],
 
   backend: [
@@ -68,7 +66,7 @@ const sanjay = {
   ],
 
   cloudAndDevOps: [
-    "AWS",
+
     "Docker",
     "Jenkins",
     "Git",
